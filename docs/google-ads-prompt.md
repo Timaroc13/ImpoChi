@@ -14,7 +14,7 @@ You are a senior Google Ads Search specialist who writes in Argentine Spanish (r
 - Independence: works for the buyer, not the factory; takes no factory commissions.
 - Fees: fixed search fee USD 300 (USD 500 for machinery), credited if the order goes ahead within 90 days; execution fee 5–7% of the order (minimum USD 800). **Minimum order USD 10.000.**
 - Does NOT do customs clearance or international freight, and does not take orders under USD 10.000.
-- Contact: quote form on each landing page, WhatsApp, reply within 24 business hours (Buenos Aires time).
+- Contact: quote form on each landing page, WhatsApp, reply in under 24 hours (service on Hong Kong hours).
 
 ## Ad groups and landing pages
 

@@ -8,7 +8,7 @@ const defaultWa = hasWhatsApp ? waLink(SITE.whatsapp, 'Hola Octa, acabo de manda
   <section class="section">
     <div class="wrap max-w-[760px]">
       <p class="eyebrow">Consulta recibida</p>
-      <h1 class="mt-4 text-h1-m md:text-h1" data-thanks-title>Listo. Te respondo en {TERMS.replyHours} h hábiles (hora de Buenos Aires).</h1>
+      <h1 class="mt-4 text-h1-m md:text-h1" data-thanks-title>Listo. Te respondo en menos de {TERMS.replyHours}hs.</h1>
       <p class="mt-4">Mientras tanto, si querés adelantar, reservá una llamada de 20 minutos o escribime por WhatsApp.</p>
       <div class="mt-6 flex flex-wrap gap-4">
         {hasWhatsApp && <a href={defaultWa} class="btn-primary" data-wa="gracias" data-wa-prefill target="_blank" rel="noopener">Escribime por WhatsApp</a>}
@@ -20,11 +20,11 @@ const defaultWa = hasWhatsApp ? waLink(SITE.whatsapp, 'Hola Octa, acabo de manda
         <div id="cal-inline" class="mt-6 min-h-[560px] w-full border border-line bg-paper-raised" data-cal-link={calSlug}></div>
       ) : SITE.booking ? (
         <div class="mt-4">
-          <p class="text-ink">Videollamada de 20 minutos, entre 9 y 19 h de Argentina. Elegí el horario que te quede cómodo.</p>
+          <p class="text-ink">Videollamada de 20 minutos. Elegí el horario que te quede cómodo.</p>
           <a href={SITE.booking} class="btn-primary mt-4" target="_blank" rel="noopener" data-booking>Elegí un horario</a>
         </div>
       ) : (
-        <p class="mt-4 text-ink-muted">Te escribo para coordinar un horario entre 9 y 19 h de Argentina.</p>
+        <p class="mt-4 text-ink-muted">Te escribo para coordinar un horario.</p>
       )}
       <h2 class="mt-10 text-h2">Qué sigue</h2>
       <ol class="mt-4 space-y-2 border-t border-line pt-4">
