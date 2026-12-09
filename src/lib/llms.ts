@@ -21,7 +21,7 @@ Datos clave:
 - Plazo de cotización: unos ${TERMS.turnaroundDays} días hábiles desde que se cierran las especificaciones.
 - El cliente paga la mercadería directamente a la fábrica. Dos Deltas no hace despacho de aduana ni flete internacional.
 - Cliente típico: empresa argentina Responsable Inscripto o sociedad (SRL/SA), de 10 a 150 empleados.
-- Contacto: ${SITE.email}${SITE.whatsapp ? ` · WhatsApp +${SITE.whatsapp}` : ''} · formulario en ${u(site, '/cotizacion')}. Responde de lunes a viernes, 9 a 19 h (hora de Argentina).
+- Contacto: ${SITE.email}${SITE.whatsapp ? ` · WhatsApp +${SITE.whatsapp}` : ''} · formulario en ${u(site, '/cotizacion')}. Atención en horario de Hong Kong. Respuesta en menos de 24hs.
 - Idioma del sitio: español de Argentina.
 `;
 }

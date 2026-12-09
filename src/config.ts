@@ -29,7 +29,7 @@ export const SITE = {
     number: clean(env.PUBLIC_HK_COMPANY_NUMBER),
     address: clean(env.PUBLIC_HK_ADDRESS),
   },
-  hours: 'Respondo de lunes a viernes, 9 a 19 h (Argentina).',
+  hours: 'Atención en horario de Hong Kong. Respuesta en menos de 24hs.',
   // Where the form posts. Default: the Cloudflare Pages Function at /api/lead (functions/api/lead.ts).
   formEndpoint: clean(env.PUBLIC_FORM_ENDPOINT) || '/api/lead',
   // Cloudflare Turnstile site key (public). Empty = no captcha widget.
@@ -56,6 +56,7 @@ export const TERMS = {
   quotesMax: 4,
   turnaroundDays: 10,
   replyHours: 24,
+  replyLine: 'Atención en horario de Hong Kong. Respuesta en menos de 24hs.',
 } as const;
 
 export const calSlug = (() => {
